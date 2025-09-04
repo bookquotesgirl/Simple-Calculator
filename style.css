@@ -1,0 +1,60 @@
+body{
+    background-color: rgb(244, 241, 241);
+    padding-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-color: white;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    padding: 20px;
+    width: 30%;
+padding-bottom: 50px;
+}
+.display input{
+    border-radius: 12px;
+    border: 1px solid black;
+    padding: 10px;
+    font-size: 25px;
+    margin-bottom: 20px;
+    text-align: end;
+    background-color: rgb(244, 241, 241);
+
+}
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    width: 100%;
+    gap: 10px;
+    justify-content: center;
+}
+.buttons button{
+    width: 100%;
+    padding: 15px;
+    font-size: 20px;
+    border-radius: 8px;
+    border: 1px solid black;
+}
+.zero{
+    grid-column: span 2;
+}
+.operator{
+    background-color: rgb(31, 70, 197);
+}
+#equals{
+    background-color: orangered;
+}
+#reset,#clear{
+    background-color: rgb(244, 241, 241);
+}
+#reset{
+    grid-column: span 2;
+
+}
+.num{
+background-color: white;
+}
